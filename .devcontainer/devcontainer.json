@@ -4,7 +4,7 @@
 	"name": "Docker in Docker",
 	// Or use a Dockerfile or Docker Compose file. More info: https://containers.dev/guide/dockerfile
 	// The shared dev-workstation image (built in mmalyska/containers) provides the tools, Go included.
-	"image": "ghcr.io/mmalyska/dev-workstation:2.0.0@sha256:45488ff4ced7d5c82f84c513076e1818bab6ba2a3d7d5df5c34a3488e1141f2f",
+	"image": "ghcr.io/mmalyska/dev-workstation:2.0.0@sha256:70e809334522e4791f239f2f1ac6c11aa125fd61edc9a3b08eac6a8ad72071f7",
 	// The image runs as vscode and has no sudo, but the docker-in-docker entrypoint must start dockerd as root.
 	// The container starts as root; VS Code, terminals and lifecycle commands still run as vscode.
 	"containerUser": "root",
